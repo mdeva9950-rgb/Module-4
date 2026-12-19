@@ -49,6 +49,8 @@ print("Sorted by values:", sorted_by_values)
 
 ## Sample Output
 
+![Output Screenshot](outputs/sort_dictionary_keys_values.png)
+
 ```text
 Original dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'orange': 'orange'}
 Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'grape': 'purple', 'orange': 'orange'}

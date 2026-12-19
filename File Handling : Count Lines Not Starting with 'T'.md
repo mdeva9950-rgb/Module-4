@@ -25,6 +25,8 @@ print("Number of lines not starting with 'T':", count)
 
 ## Output
 
+![Output Screenshot](outputs/count_lines_not_starting_with_t.png)
+
 Sample `story.txt`:
 ```text
 The sun rises in the east.

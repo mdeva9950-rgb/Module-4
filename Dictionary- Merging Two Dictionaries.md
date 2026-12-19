@@ -28,6 +28,8 @@ print("Merged Dictionary:", merged_dict)
 
 ## Output
 
+![Output Screenshot](outputs/merge_two_dictionaries.png)
+
 ```text
 Dictionary 1: {'a': 1, 'b': 2, 'c': 3}
 Dictionary 2: {'c': 30, 'd': 4, 'e': 5}

@@ -29,6 +29,8 @@ obj.mech(radius)
 
 ## Output
 
+![Output Screenshot](outputs/area_of_circle.png)
+
 ```text
 Enter the radius of the circle: 5
 Area of the circle: 78.54

@@ -23,6 +23,8 @@ except IndexError:
 
 ## Output
 
+![Output Screenshot](outputs/avoiding_index_errors.png)
+
 ```text
 You're out of list range
 ```
