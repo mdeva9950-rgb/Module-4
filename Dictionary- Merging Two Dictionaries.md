@@ -30,12 +30,6 @@ print("Merged Dictionary:", merged_dict)
 
 ![Output Screenshot](outputs/merge_two_dictionaries.png)
 
-```text
-Dictionary 1: {'a': 1, 'b': 2, 'c': 3}
-Dictionary 2: {'c': 30, 'd': 4, 'e': 5}
-Merged Dictionary: {'a': 1, 'b': 2, 'c': 30, 'd': 4, 'e': 5}
-```
-
 ## Result
 
 Thus, the Python program to merge two dictionaries using the `**` unpacking operator was executed successfully and the output was verified.

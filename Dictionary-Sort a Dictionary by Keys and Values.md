@@ -51,12 +51,6 @@ print("Sorted by values:", sorted_by_values)
 
 ![Output Screenshot](outputs/sort_dictionary_keys_values.png)
 
-```text
-Original dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'orange': 'orange'}
-Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'grape': 'purple', 'orange': 'orange'}
-Sorted by values: {'orange': 'orange', 'grape': 'purple', 'apple': 'red', 'banana': 'yellow'}
-```
-
 ## Result
 
 Thus, the Python program to sort a dictionary alphabetically by keys and by values was executed successfully and the output was verified.

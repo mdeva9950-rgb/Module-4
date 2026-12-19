@@ -25,10 +25,6 @@ except IndexError:
 
 ![Output Screenshot](outputs/avoiding_index_errors.png)
 
-```text
-You're out of list range
-```
-
 ## Result
 
 Thus, the Python program to handle an `IndexError` using a `try-except` block was executed successfully and the output was verified.

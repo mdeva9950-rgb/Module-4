@@ -27,19 +27,6 @@ print("Number of lines not starting with 'T':", count)
 
 ![Output Screenshot](outputs/count_lines_not_starting_with_t.png)
 
-Sample `story.txt`:
-```text
-The sun rises in the east.
-A boy is playing outside.
-There is a playground nearby.
-An aeroplane is flying in the sky.
-Today is a fine day.
-```
-
-```text
-Number of lines not starting with 'T': 2
-```
-
 ## Result
 
 Thus, the Python program to count the number of lines in `story.txt` not starting with `'T'` was executed successfully and the output was verified.
